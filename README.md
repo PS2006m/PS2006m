@@ -27,3 +27,4 @@ I enjoy experimenting with new technologies, working on different projects, and 
 
 - **Email:** prathamshah485@gmail.com
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/pratham-shah-773071283/)
+- **Portfolio:** [prathamshah.dev](https://prathamshah.dev/)
